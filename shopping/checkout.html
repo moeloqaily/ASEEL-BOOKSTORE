@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إتمام الشراء | ASEEL</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>أصيل</h1>
+        </div>
+
+        <nav>
+            <a href="../index.html">الرئيسية</a>
+            <a href="../catalogue.html">الكتب</a>
+            <a href="../about.html">من نحن</a>
+        </nav>
+
+        <div class="header-links">
+            <a href="../account/login.html">تسجيل الدخول</a>
+            <a href="cart.html">السلة</a>
+        </div>
+    </header>
+
+    <!-- Checkout -->
+    <section class="form-container">
+
+        <h2>إتمام الشراء</h2>
+
+        <form action="confirmation.html">
+
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" placeholder="أدخل اسمك" required>
+
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" placeholder="أدخل رقم الهاتف" required>
+
+            <label for="address">العنوان</label>
+            <input type="text" id="address" placeholder="أدخل عنوان التوصيل" required>
+
+            <label for="payment">طريقة الدفع</label>
+            <select id="payment" required>
+                <option value="">اختر طريقة الدفع</option>
+                <option value="cash">الدفع عند الاستلام</option>
+                <option value="card">بطاقة بنكية</option>
+            </select>
+
+            <button type="submit">تأكيد الطلب</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 ASEEL</p>
+    </footer>
+
+</body>
+</html>
