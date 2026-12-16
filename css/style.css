@@ -1,3 +1,22 @@
+/* ===== Start: Mohamed Ibrahim Al-Oqaily ===== */
+
+/* CSS Variables */
+:root {
+    --color-primary: #596B45;
+    --color-background: #F5F0E6;
+    --color-surface: #E8DDC8;
+    --color-text: #333;
+    --color-border: #ccc;
+    --color-white: white;
+
+    --font-family-base: Arial, sans-serif;
+    --font-size-logo: 30px;
+    --font-size-hero: 32px;
+    --font-size-price: 22px;
+    --line-height-loose: 2;
+    --line-height-normal: 1.8;
+}
+
 /* General */
 * {
     margin: 0;
@@ -6,15 +25,15 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #F5F0E6;
-    color: #333;
+    font-family: var(--font-family-base);
+    background-color: var(--color-background);
+    color: var(--color-text);
 }
 
 /* Header */
 header {
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 20px 50px;
     display: flex;
     justify-content: space-between;
@@ -22,12 +41,12 @@ header {
 }
 
 .logo h1 {
-    font-size: 30px;
+    font-size: var(--font-size-logo);
 }
 
 nav a,
 .header-links a {
-    color: white;
+    color: var(--color-white);
     text-decoration: none;
     margin: 0 10px;
 }
@@ -36,12 +55,12 @@ nav a,
 .hero {
     text-align: center;
     padding: 100px 20px;
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
 }
 
 .hero h2 {
-    color: #596B45;
-    font-size: 32px;
+    color: var(--color-primary);
+    font-size: var(--font-size-hero);
     margin-bottom: 15px;
 }
 
@@ -51,8 +70,8 @@ nav a,
 
 .btn {
     display: inline-block;
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
@@ -65,7 +84,7 @@ nav a,
 }
 
 .books h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 30px;
 }
 
@@ -76,7 +95,7 @@ nav a,
 }
 
 .book {
-    background-color: white;
+    background-color: var(--color-white);
     padding: 15px;
     width: 220px;
     border-radius: 5px;
@@ -93,14 +112,14 @@ nav a,
 }
 
 .book p {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 15px;
 }
 
 .book a {
     display: inline-block;
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 8px 15px;
     text-decoration: none;
     border-radius: 4px;
@@ -108,8 +127,8 @@ nav a,
 
 /* Footer */
 footer {
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     text-align: center;
     padding: 20px;
     margin-top: 40px;
@@ -122,10 +141,14 @@ footer {
     gap: 25px;
 }
 
+/* ===== End: Mohamed Ibrahim Al-Oqaily ===== */
+
+
+/* ===== Start: Mohamed Ali ===== */
 
 /* About Page */
 .about {
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     margin: 60px auto;
     padding: 50px;
     width: 80%;
@@ -134,20 +157,23 @@ footer {
 }
 
 .about h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 25px;
 }
 
 .about p {
-    line-height: 2;
+    line-height: var(--line-height-loose);
     margin-bottom: 15px;
 }
 
+/* ===== End: Mohamed Ali ===== */
 
+
+/* ===== Start: Youssef Sameh  ===== */
 
 /* Account Forms */
 .form-container {
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     width: 400px;
     margin: 60px auto;
     padding: 35px;
@@ -156,7 +182,7 @@ footer {
 }
 
 .form-container h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 25px;
 }
 
@@ -173,13 +199,13 @@ footer {
 .form-container input {
     padding: 12px;
     margin-bottom: 20px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--color-border);
     border-radius: 4px;
 }
 
 .form-container button {
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 12px;
     border: none;
     border-radius: 4px;
@@ -191,9 +217,13 @@ footer {
 }
 
 .form-container a {
-    color: #596B45;
+    color: var(--color-primary);
 }
 
+/* ===== End: Youssef Sameh  ===== */
+
+
+/* ===== Start: Mohamed Ali ===== */
 
 /* Product Details */
 .product-details {
@@ -203,7 +233,7 @@ footer {
     gap: 40px;
     margin: 60px auto;
     width: 80%;
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     padding: 40px;
 }
 
@@ -218,30 +248,34 @@ footer {
 }
 
 .product-info h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 20px;
 }
 
 .product-info .price {
-    color: #596B45;
-    font-size: 22px;
+    color: var(--color-primary);
+    font-size: var(--font-size-price);
     margin-bottom: 20px;
 }
 
 .product-info p {
-    line-height: 1.8;
+    line-height: var(--line-height-normal);
     margin-bottom: 20px;
 }
 
 .product-info button {
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 12px 20px;
     border: none;
     border-radius: 4px;
     cursor: pointer;
 }
 
+/* ===== End: Mohamed Ali ===== */
+
+
+/* ===== Start: Mohamed El-Barbary ===== */
 
 /* Shopping Cart */
 .cart {
@@ -250,7 +284,7 @@ footer {
 }
 
 .cart h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 30px;
     text-align: center;
 }
@@ -259,7 +293,7 @@ footer {
     display: flex;
     align-items: center;
     gap: 25px;
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     padding: 20px;
     margin-bottom: 15px;
 }
@@ -271,7 +305,7 @@ footer {
 }
 
 .cart-item h3 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 10px;
 }
 
@@ -290,8 +324,8 @@ footer {
 
 .cart-total a {
     display: inline-block;
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 4px;
@@ -301,40 +335,45 @@ footer {
 .form-container select {
     padding: 12px;
     margin-bottom: 20px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--color-border);
     border-radius: 4px;
-    background-color: white;
+    background-color: var(--color-white);
 }
 
 
 /* Confirmation */
 .confirmation {
     text-align: center;
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     width: 70%;
     margin: 80px auto;
     padding: 60px 20px;
 }
 
 .confirmation h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 20px;
 }
 
 .confirmation p {
     margin-bottom: 15px;
-    line-height: 1.8;
+    line-height: var(--line-height-normal);
 }
 
 .confirmation a {
     display: inline-block;
     margin-top: 20px;
-    background-color: #596B45;
-    color: white;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 4px;
 }
+
+/* ===== End: Mohamed El-Barbary  ===== */
+
+
+/* ===== Start: Mohamed Ali ===== */
 
 /* Developers Section */
 .developers {
@@ -343,7 +382,7 @@ footer {
 }
 
 .developers h2 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-bottom: 30px;
 }
 
@@ -355,7 +394,7 @@ footer {
 }
 
 .developer {
-    background-color: #E8DDC8;
+    background-color: var(--color-surface);
     padding: 20px;
     width: 200px;
     border-radius: 5px;
@@ -369,6 +408,8 @@ footer {
 }
 
 .developer h3 {
-    color: #596B45;
+    color: var(--color-primary);
     margin-top: 15px;
 }
+
+/* ===== End: Mohamed Ali ===== */
